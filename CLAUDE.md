@@ -1,6 +1,6 @@
 # Working in this repository
 
-This repository is the alster-research skill and its plugin marketplace (`alster-research`, one plugin, `alster-research`). It is Alster's method for research swarms. See README.md for the layout.
+This repository is the alster-research skill and its plugin marketplace (`alster-research`, one plugin, `alster-research`). It is Tom Murray's method for research swarms, built at Alster. See README.md for the layout.
 
 If you were asked to run or design a swarm, follow `skills/alster-research/SKILL.md` instead. These notes are for changing the skill itself.
 

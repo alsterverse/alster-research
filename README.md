@@ -1,8 +1,10 @@
 # alster-research
 
-Alsters metod för research-swarms i Claude Code. Skillen får Claude att designa, bygga, köra och leverera en swarm: många smala agenter parallellt, ett deterministiskt skal av skript runt dem (schema, id, merge, poäng, citatkontroll, rapportkontroll), verifiering och en skeptiker, och till sist en kort leverans i mottagarens format.
+Tom Murrays metod för research-swarms i Claude Code, framtagen på Alster. Skillen får Claude att designa, bygga, köra och leverera en swarm: många smala agenter parallellt, ett deterministiskt skal av skript runt dem (schema, id, merge, poäng, citatkontroll, rapportkontroll), verifiering och en skeptiker, och till sist en kort leverans i mottagarens format.
 
-Byggd och förvaltad av Tom Murray på Alster. Den bygger på en genomgång av alla swarms Alster körde mellan september och december 2026: förstudier, kartläggningar av leverantörer och konkurrenter, verifiering av pitchar och prototyper, kodgranskningar och massproduktion med hundratals agenter. Det som fungerade blev regler och skript, det som gick sönder blev golvet.
+Metoden och skillen är framtagna och förvaltas av Tom Murray ([@Tommurray44](https://github.com/Tommurray44)). Skriv till Tom eller öppna en issue i repot med frågor, fel och förslag.
+
+Skillen bygger på en genomgång av alla swarms Tom körde på Alster mellan september och december 2026: förstudier, kartläggningar av leverantörer och konkurrenter, verifiering av pitchar och prototyper, kodgranskningar och massproduktion med hundratals agenter. Det som fungerade blev regler och skript, det som gick sönder blev golvet.
 
 ## Vad den gör
 
@@ -94,3 +96,7 @@ Se CLAUDE.md. Tester:
 ```bash
 python3 -m unittest discover tests
 ```
+
+## Licens
+
+MIT-licensierad: se [LICENSE](LICENSE). Metoden och skillen är framtagna av Tom Murray.

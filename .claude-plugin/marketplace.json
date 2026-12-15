@@ -4,7 +4,7 @@
     "name": "Alster"
   },
   "metadata": {
-    "description": "Alsters metod för research-swarms i Claude Code"
+    "description": "Tom Murrays metod för research-swarms i Claude Code, framtagen på Alster"
   },
   "plugins": [
     {
@@ -13,7 +13,9 @@
       "version": "0.1.0",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/alster-research"]
+      "skills": [
+        "./skills/alster-research"
+      ]
     }
   ]
 }

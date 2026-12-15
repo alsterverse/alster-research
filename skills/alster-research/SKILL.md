@@ -1,10 +1,12 @@
 ---
 name: alster-research
-description: "Alster's method for research swarms: many narrow agents in parallel, as Claude Code subagents (no API key) or through the Claude API, inside a deterministic script shell, with verification, a skeptic and a short deliverable in the client's format. Use it, rather than a generic deep-research skill, for Alster research: when someone wants to swarm something, run a research swarm, spin up subagents or independent agents for research, map a market, competitors, vendors or prospects, run a förstudie or competitor analysis, fact-check the claims in a pitch, prototype, website or analysis, validate a concept before building, audit a codebase for a question without changing code, or run hundreds of uniform agent tasks. Also for a pasted build order, build list, byggspec or work order that sets up agents, cells or tracks, and for writing one. Swedish: swarma, svärm, dra upp agenter, faktakolla, verifiera påståendena. Not for building code in parallel, reviewing a diff, or a question a few searches answer."
+description: "Tom Murray's method for research swarms, built at Alster: many narrow agents in parallel, as Claude Code subagents (no API key) or through the Claude API, inside a deterministic script shell, with verification, a skeptic and a short deliverable in the client's format. Use it, rather than a generic deep-research skill, when someone wants to swarm something, run a research swarm, spin up subagents or independent agents for research, map a market, competitors, vendors or prospects, run a förstudie or competitor analysis, fact-check the claims in a pitch, prototype, website or analysis, validate a concept before building, audit a codebase for a question without changing code, or run hundreds of uniform agent tasks. Also for a pasted build order, build list, byggspec or work order that sets up agents, cells or tracks, and for writing one. Swedish: swarma, svärm, dra upp agenter, faktakolla, verifiera påståendena. Not for building code in parallel, reviewing a diff, or a question a few searches answer."
 argument-hint: "<fråga eller inklistrad build order> | order <fråga> | delta <ändring>"
 ---
 
 # Alster research
+
+Tom Murray's method for research swarms, built at Alster.
 
 A swarm is many narrow agents, a deterministic shell around them and one person who decides. The runs that delivered were small and framed: seven agents and one synthesis gave a meeting brief in nine minutes that corrected the client's own picture. The runs that hurt were wide and unframed: a hundred cells built and never run, four hours lost to platform limits found mid-run, a 9 300-word report nobody wanted, a verdict scale that collapsed into "partly". This skill holds what those runs taught.
 

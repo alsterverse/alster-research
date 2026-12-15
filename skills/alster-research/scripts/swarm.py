@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""swarm.py: the deterministic layer of an Alster research swarm.
+"""swarm.py: the deterministic layer of a research swarm (alster-research skill).
 
 One file, standard library only, Python 3.9+. Validates, merges, samples, scores and
 checks the files described in references/contracts.md of the alster-research skill.
