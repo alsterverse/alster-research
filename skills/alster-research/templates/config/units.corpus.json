@@ -1,0 +1,23 @@
+[
+  {
+    "id": "L1",
+    "track": "L",
+    "title": "Positionering",
+    "mission": "Vad säger avsändaren att den är och lovar, och vad skiljer det från en generisk konkurrent? Läs hela korpus via corpus/index.json. Citera ordagrant.",
+    "hyp": [
+      "H1"
+    ],
+    "seeds": []
+  },
+  {
+    "id": "L2",
+    "track": "L",
+    "title": "Bevis",
+    "mission": "Vilka bevis (case, siffror, kunder, resultat) bär löftena, och var saknas de? Läs hela korpus via corpus/index.json. Citera ordagrant.",
+    "hyp": [
+      "H1",
+      "H2"
+    ],
+    "seeds": []
+  }
+]

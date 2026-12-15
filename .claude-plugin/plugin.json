@@ -1,0 +1,18 @@
+{
+  "name": "alster-research",
+  "version": "0.1.0",
+  "description": "Alsters metod för research-swarms i Claude Code: smala agenter parallellt, ett deterministiskt skal av skript, verifiering och skeptiker, och en kort leverans i mottagarens format",
+  "author": {
+    "name": "Tom Murray",
+    "url": "https://github.com/Tommurray44"
+  },
+  "homepage": "https://github.com/alsterverse/alster-research",
+  "repository": "https://github.com/alsterverse/alster-research",
+  "keywords": [
+    "research",
+    "swarm",
+    "agents",
+    "verification",
+    "subagents"
+  ]
+}

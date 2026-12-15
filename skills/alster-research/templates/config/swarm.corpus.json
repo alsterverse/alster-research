@@ -1,0 +1,68 @@
+{
+  "name": "{{NAME}}",
+  "kind": "{{KIND}}",
+  "variant": "lätt",
+  "date": "{{DATE}}",
+  "question": "Hur kommunicerar X i dag, och var glappar det mot tesen?",
+  "decision": "Vilket beslut underlaget ska bära, och vem som fattar det.",
+  "recipient": "Beställaren",
+  "language": "sv",
+  "deliverable": {
+    "format": "docx",
+    "max_words": 1500,
+    "short_first": true
+  },
+  "models": {
+    "research": "sonnet",
+    "verify": "sonnet",
+    "skeptic": "opus",
+    "synth": "opus",
+    "bulk": "haiku"
+  },
+  "budgets": {
+    "searches_per_unit": 0,
+    "fetches_per_unit": 0,
+    "parallel": 8,
+    "max_attempts": 2,
+    "min_findings": 5,
+    "min_verified": 3,
+    "search_cap": 200,
+    "quote_max_words": 15
+  },
+  "hypotheses": [
+    "H1",
+    "H2"
+  ],
+  "fields": {},
+  "verdict_criteria": {
+    "HÅLLER": "Läst primärkälla eller två oberoende källor; citatet bär påståendet med samma siffra, enhet, år och avgränsning.",
+    "DELVIS": "Källan bär en del av påståendet, eller en annan siffra, period eller avgränsning. Correction krävs.",
+    "HÅLLER_INTE": "En läst källa säger emot. Correction krävs.",
+    "OKÄNT": "Inget belägg hittat inom budget.",
+    "EJ_LÄSBAR": "Källan finns men gick inte att läsa (403, 429, inloggning, betalvägg).",
+    "KRÄVER_MÄNNISKA": "Bara en person kan avgöra: samtal, test med användare, app bakom inloggning."
+  },
+  "qa": {
+    "sample_pct": 15,
+    "chunk_size": 25,
+    "max_items": 40,
+    "pass_rate": null
+  },
+  "report": {
+    "path": "out/rapport.md",
+    "sections": [
+      "Slutsats",
+      "Det som bär tesen",
+      "Glappen",
+      "Förslag",
+      "Vad vi inte vet"
+    ],
+    "max_words": 1200,
+    "strict_numbers": true
+  },
+  "api": {
+    "effort_research": "high",
+    "effort_verify": "medium",
+    "max_tokens": 32000
+  }
+}

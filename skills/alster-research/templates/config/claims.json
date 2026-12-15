@@ -1,0 +1,18 @@
+[
+  {
+    "id": "C01",
+    "claim": "Påståendet som det står i materialet.",
+    "type": "siffra",
+    "track": "T1",
+    "origin": "input/material.md, avsnitt 2",
+    "quote": "ordagrant ur materialet"
+  },
+  {
+    "id": "C02",
+    "claim": "Ett löfte om funktion.",
+    "type": "löfte",
+    "track": "T2",
+    "origin": "input/prototyp.html, skärm 3",
+    "quote": "ordagrant ur materialet"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "nordic",
+    "track": "N",
+    "title": "Norden",
+    "mission": "Alla X i Sverige, Norge, Danmark och Finland. Sök på svenska, norska, danska, finska och engelska. Listor och jämförelsesajter bara för att hitta namn; varje fält beläggs på bolagets egen sida. Högst 15 poster.",
+    "hyp": [],
+    "seeds": [
+      "Namn att verifiera, inte fakta"
+    ]
+  },
+  {
+    "id": "dach",
+    "track": "E",
+    "title": "Tyskland, Österrike, Schweiz",
+    "mission": "Alla X i Tyskland, Österrike och Schweiz. Sök på tyska och engelska. Listor och jämförelsesajter bara för att hitta namn; varje fält beläggs på bolagets egen sida. Högst 15 poster.",
+    "hyp": [],
+    "seeds": []
+  }
+]

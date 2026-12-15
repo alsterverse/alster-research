@@ -1,0 +1,18 @@
+[
+  {
+    "id": "T1-01",
+    "track": "T1",
+    "title": "Kort titel",
+    "mission": "Hela uppdraget, självbärande: vad som ska fram, var det troligen finns, vilka vinklar och vilka språk. Hänvisa aldrig till en annan enhet.",
+    "hyp": ["H1"],
+    "seeds": ["Namn att verifiera, inte fakta"]
+  },
+  {
+    "id": "T1-02",
+    "track": "T1",
+    "title": "Skeptiker: argumentera emot huvudtesen",
+    "mission": "Argumentera för att H1 är fel. Leta belägg för motsatsen och redovisa ärligt det motbevis du inte kunde fälla i counter_evidence.",
+    "hyp": ["H1"],
+    "seeds": []
+  }
+]

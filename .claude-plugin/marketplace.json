@@ -1,0 +1,19 @@
+{
+  "name": "alster-research",
+  "owner": {
+    "name": "Alster"
+  },
+  "metadata": {
+    "description": "Alsters metod för research-swarms i Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "alster-research",
+      "description": "Designar, bygger, kör och levererar research-swarms: kartläggningar, förstudier, verifiering av påståenden, kodgranskningar och massuppgifter",
+      "version": "0.1.0",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/alster-research"]
+    }
+  ]
+}

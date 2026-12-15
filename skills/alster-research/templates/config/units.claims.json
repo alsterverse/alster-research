@@ -1,0 +1,18 @@
+[
+  {
+    "id": "T1",
+    "track": "T1",
+    "title": "Siffror och marknad",
+    "mission": "Pröva påståendena i config/claims.json med track T1. Primärkällor och egen beräkning med visad formel först.",
+    "hyp": [],
+    "seeds": []
+  },
+  {
+    "id": "T2",
+    "track": "T2",
+    "title": "Produkt och funktion",
+    "mission": "Pröva påståendena i config/claims.json med track T2 mot produktens och konkurrenternas egna sidor och dokumentation.",
+    "hyp": [],
+    "seeds": []
+  }
+]

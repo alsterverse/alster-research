@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "name": "oppet_api",
+      "field": "api.public_docs",
+      "op": "true",
+      "points": 3
+    },
+    {
+      "name": "storlek",
+      "field": "employees",
+      "op": "gte",
+      "value": 50,
+      "points": 2
+    },
+    {
+      "name": "direkt",
+      "field": "category",
+      "op": "eq",
+      "value": "direkt",
+      "points": 2
+    }
+  ],
+  "shortlist": {
+    "size": 12,
+    "min_points": 0,
+    "always_include": []
+  }
+}
