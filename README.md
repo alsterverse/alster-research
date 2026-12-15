@@ -99,4 +99,4 @@ python3 -m unittest discover tests
 
 ## Licens
 
-MIT-licensierad: se [LICENSE](LICENSE). Metoden och skillen är framtagna av Tom Murray.
+MIT-licensierad, upphovsrätt Alster: se [LICENSE](LICENSE). Metoden och skillen är framtagna av Tom Murray.
